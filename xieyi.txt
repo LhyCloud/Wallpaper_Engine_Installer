@@ -1,0 +1,4 @@
+相关网站：
+Steam创意工坊Wallpaper Engine：https://steamcommunity.com/app/431960/workshop/
+Steam创意工坊下载站：http://steamworkshop.download/
+安装包仓库：https://github.com/LhyCloud/Wallpaper_Engine_Installer
